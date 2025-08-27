@@ -20,22 +20,21 @@ public class Cliente {
     private Vendedor vendedor;
 
     @ManyToOne
-    @JoinColumn(name = "grupo_id")
-    private Grupo grupo;
+    @JoinColumn(name = "plano_id")
+    private Plano plano;
 
     public Cliente() {}
 
-    public Cliente(String nome, String cpf, String email, String telefone, Integer numeroCota, Vendedor vendedor, Grupo grupo) {
+    public Cliente(String nome, String cpf, String email, String telefone, Integer numeroCota, Vendedor vendedor, Plano plano) {
         this.nome = nome;
         this.cpf = cpf;
         this.email = email;
         this.telefone = telefone;
         this.numeroCota = numeroCota;
         this.vendedor = vendedor;
-        this.grupo = grupo;
+        this.plano = plano;
     }
 
-    // Getters e Setters
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
@@ -57,6 +56,6 @@ public class Cliente {
     public Vendedor getVendedor() { return vendedor; }
     public void setVendedor(Vendedor vendedor) { this.vendedor = vendedor; }
 
-    public Grupo getGrupo() { return grupo; }
-    public void setGrupo(Grupo grupo) { this.grupo = grupo; }
+    public Plano getPlano() { return plano; }
+    public void setPlano(Plano plano) { this.plano = plano; }
 }
